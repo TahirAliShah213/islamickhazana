@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Takbeer e Tahrima",
+    "description": "Dono haath kandhon ya kaanon tak uthakar 'Allahu Akbar' kahen aur haath bandh lein. Mard naaf ke neeche aur aurat seene par haath bandhti hai.",
+    "imagePath": "assets/images/namaz/n00.png"
+  },
+  {
+    "title": "Qiyam",
+    "description": "Seedha kharay ho kar Surah Al-Fatiha parhein aur phir Quran ki koi chhoti surah ya ayat parhein.",
+    "imagePath": "assets/images/namaz/n1.png"
+  },
+  {
+    "title": "Ruku",
+    "description": "Jhuk kar dono haath ghutnon par rakhein. Peeth seedhi rakhein aur kam az kam 3 martaba kahen 'Subhana Rabbiyal Azeem'.",
+    "imagePath": "assets/images/namaz/n3.png"
+  },
+  {
+    "title": "Qaumah",
+    "description": "Ruku se uth kar seedha kharay ho jayein aur kahen 'Sami Allahu liman hamidah' aur phir 'Rabbana lakal hamd'.",
+    "imagePath": "assets/images/namaz/n2.png"
+  },
+  {
+    "title": "Sajda",
+    "description": "Zameen par sajda karein. Maatha, naak, dono haath, dono ghutne aur pairon ki ungliyan zameen par honi chahiye. Kam az kam 3 martaba kahen 'Subhana Rabbiyal A'la'.",
+    "imagePath": "assets/images/namaz/n4.png"
+  },
+  {
+    "title": "Tashahhud",
+    "description": "Do rakat ke baad baith kar 'Attahiyyatu lillahi...' parhein. Agar namaz 3 ya 4 rakat ki hai to phir aglay rakat ke liye kharay ho jayein.",
+    "imagePath": "assets/images/namaz/n6.png"
+  },
+  {
+    "title": "Durood e Ibrahim",
+    "description": "Aakhri rakat me Attahiyyat ke baad Durood e Ibrahim parhein.",
+    "imagePath": "assets/images/namaz/n5.png"
+  },
+  {
+    "title": "Salam",
+    "description": "Namaz khatam karne ke liye pehle daayein taraf aur phir baayein taraf salam pherein aur kahen 'Assalamu Alaikum wa Rahmatullah'.",
+    "imagePath": "assets/images/namaz/n7.png"
+  }
+]

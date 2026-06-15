@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Haath Dhona",
+    "description": "Dono haath kalaiyon tak 3 martaba achi tarah dhoyein.",
+    "imagePath": "assets/images/wazu/w0.png"
+  },
+  {
+    "title": "Kulli Karna",
+    "description": "Munh mein pani le kar 3 martaba achi tarah kulli karein.",
+    "imagePath": "assets/images/wazu/w1.png"
+  },
+  {
+    "title": "Naak Mein Pani Dalna",
+    "description": "Naak mein pani daal kar 3 martaba saaf karein.",
+    "imagePath": "assets/images/wazu/w2.png"
+  },
+  {
+    "title": "Chehra Dhona",
+    "description": "Peshani se thodi tak aur dono kaanon tak poora chehra 3 martaba dhoyein.",
+    "imagePath": "assets/images/wazu/w3.png"
+  },
+  {
+    "title": "Bazu Dhona",
+    "description": "Dono bazu kohniyon tak 3 martaba dhoyein pehle daaya phir baaya.",
+    "imagePath": "assets/images/wazu/w4.png"
+  },
+  {
+    "title": "Masah Karna",
+    "description": "Geelay haathon se sar ka masah karein.",
+    "imagePath": "assets/images/wazu/w6.png"
+  },
+  {
+    "title": "Kaanon Ka Masah",
+    "description": "Geelay haathon se kaanon ke andar aur bahar ka masah karein.",
+    "imagePath": "assets/images/wazu/w7.png"
+  },
+  {
+    "title": "Paon Dhona",
+    "description": "Dono paon takhno tak 3 martaba dhoyein pehle daaya phir baaya.",
+    "imagePath": "assets/images/wazu/w8.png"
+  }
+]
